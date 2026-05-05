@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPA Day Brasil 2026 — Inscrição de Cervejarias</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#FEF8EE;color:#1A2B52}
+:root{--cream:#FEF8EE;--red:#E8514C;--blue:#3BACD8;--yellow:#F5A830;--navy:#1A2B52;--green:#1E5C4A;--orange:#E87A30}
+.tk{background:var(--blue);overflow:hidden;padding:9px 0;white-space:nowrap}
+.tk.yw{background:var(--yellow)}.tk.rd{background:var(--red)}
+.tki{display:inline-block;animation:tick 28s linear infinite;font-family:monospace;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#fff}
+.tk.yw .tki{color:var(--navy)}@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.mw{max-width:720px;margin:0 auto;padding:0 20px}
+[data-v]{display:none}[data-v].on{display:block}
+.hero{background:var(--cream);text-align:center;padding:44px 20px 20px}
+.ht{font-size:clamp(52px,12vw,80px);font-weight:900;color:var(--navy);line-height:.9;letter-spacing:-4px}
+.hs{font-size:clamp(28px,6vw,44px);font-style:italic;color:var(--red);margin:6px 0 16px}
+.hy{display:inline-block;background:var(--navy);color:#fff;border-radius:40px;padding:8px 30px;font-size:22px;font-weight:900;letter-spacing:2px;margin-bottom:28px}
+.cta{background:var(--red);color:#fff;border:none;border-radius:8px;padding:14px 34px;font-weight:900;font-size:16px;cursor:pointer;letter-spacing:1px;font-family:monospace;text-transform:uppercase}
+.sbar{background:var(--yellow);padding:26px 20px}
+.sgrid{display:flex;gap:16px;justify-content:space-around;flex-wrap:wrap;max-width:720px;margin:0 auto}
+.sn{font-size:clamp(26px,7vw,38px);font-weight:900;color:var(--navy);line-height:1;text-align:center}
+.sl{font-size:9px;font-weight:800;color:var(--navy);letter-spacing:2px;text-transform:uppercase;font-family:monospace;margin-top:4px;text-align:center}
+.wv{display:block;width:100%;margin-bottom:-2px}
+.bcream{background:var(--cream);padding:38px 20px}
+.bnavy{background:var(--navy);padding:38px 20px}
+.bred{background:var(--red);padding:38px 20px;text-align:center}
+.stitle{font-size:clamp(24px,5vw,36px);font-weight:900;line-height:1;letter-spacing:-1px;margin-bottom:18px;text-align:center}
+.card{background:#fff;border-radius:12px;padding:20px;margin-bottom:14px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.pt{background:#fff;border-radius:12px;overflow:hidden;width:100%;border-collapse:collapse}
+.pt thead tr{background:var(--navy)}.pt thead th{padding:11px 15px;font-size:9px;color:var(--yellow);letter-spacing:2px;text-transform:uppercase;font-weight:900;font-family:monospace;text-align:left}
+.pt tbody tr:nth-child(odd){background:var(--cream)}.pt tbody td{padding:13px 15px;font-family:monospace;font-size:14px;font-weight:700;color:var(--navy);border-top:1px solid rgba(26,43,82,.06)}
+.pt tbody td.pp{font-size:18px;font-weight:900;color:var(--red)}.pt tbody td.bp{font-size:12px;color:rgba(26,43,82,.6)}
+/* Triggers table on landing */
+.trig-table{width:100%;border-collapse:collapse;margin-top:16px}
+.trig-table thead tr{background:var(--navy)}
+.trig-table thead th{padding:10px 14px;font-size:9px;color:var(--yellow);letter-spacing:2px;text-transform:uppercase;font-weight:900;font-family:monospace;text-align:left}
+.trig-table tbody tr{border-bottom:1px solid rgba(26,43,82,.08)}
+.trig-table tbody tr:last-child{border-bottom:none}
+.trig-table tbody td{padding:13px 14px;font-size:13px;line-height:1.5;color:var(--navy);vertical-align:top}
+.trig-table tbody td:nth-child(2){font-size:11px;color:rgba(26,43,82,.6);font-family:monospace}
+.trig-table tbody td:nth-child(3){font-weight:900;color:var(--green);font-family:monospace;font-size:13px;white-space:nowrap}
+.trig-odd{background:var(--cream)}.trig-even{background:#fff}
+/* Events */
+.esel{background:var(--cream);min-height:100vh}
+.egrid{display:flex;flex-direction:column;gap:12px}
+.ecard{background:#fff;border-radius:12px;padding:20px 22px;border:2px solid rgba(26,43,82,.08);cursor:pointer;transition:all .2s;display:flex;justify-content:space-between;align-items:center}
+.ecard:hover{border-color:var(--red);box-shadow:0 4px 20px rgba(232,81,76,.15);transform:translateY(-1px)}
+.en{font-size:18px;font-weight:900;color:var(--navy)}.ed{font-size:11px;color:var(--red);font-weight:700;font-family:monospace;letter-spacing:1px;text-transform:uppercase;margin-top:4px}
+.ea{font-size:22px;color:var(--red);opacity:.5}.ecard:hover .ea{opacity:1}
+.bk{background:transparent;border:1px solid rgba(26,43,82,.2);color:var(--navy);border-radius:6px;padding:6px 14px;font-size:12px;cursor:pointer;font-family:monospace;margin-bottom:18px}
+/* Form */
+.fst{font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase;font-family:monospace;margin-bottom:12px;padding-bottom:7px}
+.fst.r{color:var(--red);border-bottom:3px solid var(--red)}.fst.bl{color:var(--blue);border-bottom:3px solid var(--blue)}.fst.yw{color:var(--orange);border-bottom:3px solid var(--yellow)}.fst.nv{color:var(--navy);border-bottom:3px solid var(--navy)}
+.fr{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.fg{display:flex;flex-direction:column;flex:1;min-width:180px}
+.fg.full{min-width:100%}
+label{font-size:10px;color:var(--navy);letter-spacing:1.5px;text-transform:uppercase;font-weight:800;font-family:monospace;display:block;margin-bottom:5px}
+input,textarea,select{background:#fff;border:2px solid rgba(26,43,82,.15);border-radius:8px;color:#1A1A1A;padding:10px 12px;font-size:14px;outline:none;width:100%;font-family:inherit;transition:border-color .15s}
+input:focus,textarea:focus,select:focus{border-color:var(--blue)}
+input.er{border-color:var(--red)}
+.em{font-size:10px;color:var(--red);font-weight:700;margin-top:3px;font-family:monospace;display:none}
+.em.show{display:block}
+.fn{font-size:10px;color:rgba(26,43,82,.5);margin-top:3px;font-family:monospace}
+/* Beer block */
+.bb{border-bottom:1px dashed rgba(26,43,82,.15);padding-bottom:20px;margin-bottom:20px}
+.bb:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.bn{font-size:10px;color:var(--orange);font-family:monospace;font-weight:900;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+/* Fetch status */
+.bfetch{background:rgba(59,172,216,.08);border:1px solid rgba(59,172,216,.3);border-radius:8px;padding:10px 13px;margin-top:8px;font-size:12px}
+.bfetch.loading{background:rgba(245,168,48,.08);border-color:rgba(245,168,48,.3)}
+.bfetch.error{background:rgba(232,81,76,.06);border-color:rgba(232,81,76,.2);color:var(--red)}
+.bfetch-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.bfetch-val{background:#fff;border-radius:4px;padding:2px 8px;font-family:monospace;font-size:11px;font-weight:700;color:var(--navy);border:1px solid rgba(26,43,82,.08)}
+.bfetch-val.note{color:var(--orange);background:rgba(245,168,48,.1);border-color:rgba(245,168,48,.2)}
+.bfetch-val.gn{color:var(--green);background:rgba(30,92,74,.08);border-color:rgba(30,92,74,.2)}
+.spin{display:inline-block;animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+/* Triggers in form */
+.ti{display:flex;align-items:flex-start;gap:12px;background:#fff;border:1px solid rgba(26,43,82,.1);border-radius:8px;padding:12px 14px;margin-bottom:10px;cursor:pointer;transition:all .15s}
+.ti:hover{border-color:var(--blue);background:rgba(59,172,216,.05)}.ti.ck{background:rgba(59,172,216,.08);border-color:var(--blue)}
+.tcb{width:22px;height:22px;border-radius:4px;border:2px solid rgba(26,43,82,.25);background:transparent;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;transition:all .15s}
+.ti.ck .tcb{background:var(--blue);border-color:var(--blue)}
+.tck{display:none;font-size:13px;color:#fff;font-weight:900}.ti.ck .tck{display:block}
+.ti-label{font-size:13px;color:#1A1A1A;font-weight:600;margin-bottom:3px;flex:1}
+.ti-note{font-size:11px;color:rgba(26,43,82,.6);line-height:1.5;font-style:italic;margin-bottom:5px}
+.tbg{display:inline-block;background:var(--yellow);color:var(--navy);border-radius:4px;padding:2px 8px;font-size:10px;font-weight:900;font-family:monospace;white-space:nowrap;margin-top:4px}
+/* Launch checkbox */
+.launch-row{display:flex;align-items:flex-start;gap:10px;margin-top:10px;cursor:pointer;padding:8px 10px;border-radius:6px;transition:background .15s;border:1px solid rgba(26,43,82,.08)}
+.launch-row:hover{background:rgba(232,81,76,.04)}
+.launch-row.ck{background:rgba(232,81,76,.05);border-color:rgba(232,81,76,.2)}
+.launch-cb{width:18px;height:18px;border-radius:3px;border:2px solid rgba(26,43,82,.25);background:transparent;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;transition:all .15s}
+.launch-row.ck .launch-cb{background:var(--red);border-color:var(--red)}
+.launch-ck{display:none;font-size:11px;color:#fff;font-weight:900}.launch-row.ck .launch-ck{display:block}
+.launch-label{font-size:12px;color:rgba(26,43,82,.7);line-height:1.5}
+.launch-row.ck .launch-label{color:var(--red)}
+/* Launch extra fields */
+.launch-fields{background:rgba(232,81,76,.04);border:1px solid rgba(232,81,76,.15);border-radius:8px;padding:12px;margin-top:8px;display:none}
+.launch-fields.show{display:block}
+/* Bonif summary */
+.bfs{background:var(--navy);border-radius:10px;padding:14px 16px;margin-top:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.bfs.zero{background:var(--green)}
+.bfn{font-size:36px;font-weight:900;color:#fff;line-height:1}
+.bfl{font-size:9px;color:rgba(255,255,255,.7);font-family:monospace;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px}
+.zero-badge{background:#fff;color:var(--green);border-radius:7px;padding:7px 12px;font-size:12px;font-weight:900;font-family:monospace}
+/* Price preview in form */
+.price-preview{background:rgba(30,92,74,.07);border:1px solid rgba(30,92,74,.18);border-radius:8px;padding:10px 13px;margin-top:8px;font-family:monospace;font-size:12px}
+.pp-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:3px}
+.pp-row:last-child{margin-bottom:0;border-top:1px solid rgba(30,92,74,.15);padding-top:5px;margin-top:5px}
+.pp-label{color:rgba(26,43,82,.6)}
+.pp-val{font-weight:900;color:var(--navy)}
+.pp-val.big{font-size:16px;color:var(--green)}
+/* Submit */
+.sub-btn{width:100%;padding:15px;background:var(--red);color:#fff;border:none;border-radius:10px;font-weight:900;font-size:15px;cursor:pointer;letter-spacing:1px;font-family:monospace;text-transform:uppercase;margin-bottom:12px}
+.al{display:block;text-align:center;background:transparent;border:none;color:rgba(26,43,82,.2);font-size:10px;cursor:pointer;font-family:monospace}
+/* Dashboard */
+.dh{background:var(--navy);padding:18px 20px 24px}
+.dhi{max-width:720px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px}
+.dt{font-size:26px;font-weight:900;color:#fff;letter-spacing:-1px}
+.ds{font-size:9px;color:var(--yellow);letter-spacing:3px;font-family:monospace;font-weight:800;text-transform:uppercase;margin-bottom:3px}
+.da{display:flex;gap:8px;flex-wrap:wrap}
+.bs{padding:6px 12px;border-radius:6px;font-size:11px;font-weight:900;cursor:pointer;font-family:monospace;text-transform:uppercase;border:none}
+.bbl{background:var(--blue);color:#fff}.bwo{background:transparent;border:1px solid rgba(255,255,255,.3)!important;color:rgba(255,255,255,.7)}
+.sc-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.sc{flex:1;min-width:70px;border-radius:10px;padding:11px 14px;text-align:center;cursor:pointer;transition:opacity .15s}
+.sc:not(.on){opacity:.5}.sc .sn2{font-size:24px;font-weight:900;color:#fff}.sc .sl2{font-size:9px;color:rgba(255,255,255,.7);font-family:monospace;letter-spacing:1px;text-transform:uppercase}
+.sc-nv{background:var(--navy)}.sc-yw{background:var(--yellow)}.sc-gn{background:var(--green)}.sc-rd{background:var(--red)}
+.fb{background:#fff;border-radius:10px;padding:11px 12px;margin-bottom:12px;border:1px solid rgba(26,43,82,.1)}
+.fl{font-size:9px;color:var(--navy);letter-spacing:2px;text-transform:uppercase;font-weight:800;font-family:monospace;margin-bottom:7px}
+.fe{display:flex;gap:6px;flex-wrap:wrap}
+.feb{border-radius:20px;padding:4px 11px;font-size:10px;font-weight:700;border:2px solid rgba(26,43,82,.15);background:transparent;color:var(--navy);cursor:pointer;font-family:monospace}
+.feb.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+/* Sub cards */
+.sc-card{background:#fff;border-radius:12px;padding:16px;margin-bottom:10px;border-top:4px solid var(--yellow);box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.sc-card.approved{border-top-color:var(--green)}.sc-card.rejected{border-top-color:var(--red)}.sc-card.pending{border-top-color:var(--yellow)}
+.scn{font-size:17px;font-weight:900;color:var(--navy)}.scm{font-size:11px;color:rgba(26,43,82,.6);font-family:monospace;margin-top:2px;margin-bottom:9px}
+.tgs{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:9px}
+.tg{border-radius:4px;padding:2px 7px;font-size:10px;font-weight:900;font-family:monospace;text-decoration:none;display:inline-block}
+.tg-yw{background:var(--yellow);color:var(--navy)}.tg-bl{background:var(--blue);color:#fff}.tg-nv{background:var(--navy);color:#fff}.tg-cr{background:var(--cream);color:var(--navy);border:1px solid rgba(26,43,82,.1)}.tg-gn{background:var(--green);color:#fff}
+.bpv{display:flex;gap:5px;flex-wrap:wrap}
+.bpl{background:var(--cream);border:1px solid rgba(26,43,82,.1);border-radius:5px;padding:3px 9px;font-size:11px;font-weight:700;color:var(--navy)}
+.stb{padding:5px 9px;border-radius:5px;border:2px solid;font-weight:900;font-size:12px;cursor:pointer;transition:all .15s}
+.db{background:transparent;border:1px solid rgba(26,43,82,.15);color:rgba(26,43,82,.5);border-radius:5px;padding:4px 9px;font-size:10px;cursor:pointer;font-family:monospace}
+/* Detail */
+.sd{background:var(--cream);border-radius:8px;padding:12px;margin-top:12px;display:none}.sd.open{display:block}
+.dc{font-size:11px;color:rgba(26,43,82,.8);font-family:monospace;margin-bottom:10px;background:#fff;border-radius:6px;padding:8px 12px}
+.bdc{background:#fff;border-radius:10px;padding:13px 14px;margin-bottom:10px;border:1px solid rgba(26,43,82,.08)}
+.bdc-head{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.bdc-info{flex:1;min-width:180px}
+.bdc-name{font-size:14px;font-weight:900;color:var(--navy);margin-bottom:2px}
+.bdc-style{font-size:11px;color:rgba(26,43,82,.6);font-family:monospace;margin-bottom:6px}
+.bdc-specs{display:flex;gap:5px;flex-wrap:wrap}
+.spec{background:var(--cream);border-radius:4px;padding:2px 8px;font-family:monospace;font-size:11px;font-weight:700;color:var(--navy);border:1px solid rgba(26,43,82,.08)}
+.spec.note{background:rgba(245,168,48,.12);color:var(--orange);border-color:rgba(245,168,48,.25)}
+.spec.rd{background:rgba(232,81,76,.08);color:var(--red);border-color:rgba(232,81,76,.2)}
+.spec.bl{background:rgba(59,172,216,.1);color:var(--blue);border-color:rgba(59,172,216,.2)}
+/* Pricing box in detail */
+.pbox{background:rgba(30,92,74,.06);border:1px solid rgba(30,92,74,.18);border-radius:8px;padding:11px 12px;min-width:160px;flex-shrink:0}
+.pbox-row{display:flex;justify-content:space-between;font-family:monospace;font-size:11px;margin-bottom:4px;gap:8px}
+.pbox-row:last-child{margin-bottom:0;border-top:1px solid rgba(30,92,74,.15);padding-top:5px;margin-top:5px}
+.pbox-l{color:rgba(26,43,82,.6)}
+.pbox-v{font-weight:900;color:var(--navy)}
+.pbox-final{font-size:15px;font-weight:900;color:var(--green)}
+/* Fichas badge */
+.ficha-badge{display:inline-flex;align-items:center;gap:5px;border-radius:6px;padding:4px 10px;font-family:monospace;font-size:12px;font-weight:900;margin-top:8px}
+.ficha-1{background:rgba(59,172,216,.12);color:var(--blue);border:1px solid rgba(59,172,216,.25)}
+.ficha-2{background:rgba(245,168,48,.15);color:#B87400;border:1px solid rgba(245,168,48,.3)}
+.ficha-3{background:rgba(232,81,76,.1);color:var(--red);border:1px solid rgba(232,81,76,.2)}
+/* Success */
+.sw{background:var(--cream);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 20px}
+.se{font-size:68px;margin-bottom:18px}
+.st{font-size:38px;font-weight:900;color:var(--red);line-height:1;letter-spacing:-2px;margin-bottom:7px}
+.ss{font-size:24px;font-style:italic;color:var(--navy);margin-bottom:18px}
+.sb{font-size:13px;color:rgba(26,43,82,.7);line-height:1.7;max-width:360px;margin-bottom:26px}
+.eba{background:var(--navy);color:#fff;border-radius:8px;padding:9px 18px;font-family:monospace;font-weight:900;font-size:12px;letter-spacing:1px;margin-bottom:22px;display:inline-block}
+.eny{color:var(--yellow)}
+/* Admin */
+.ag{background:var(--cream);min-height:100vh;display:flex;align-items:center;justify-content:center}
+.agc{background:#fff;border-radius:14px;padding:34px 28px;max-width:380px;width:100%;box-shadow:0 8px 30px rgba(26,43,82,.1)}
+.agt{font-size:20px;font-weight:900;color:var(--navy);margin-bottom:5px;text-align:center}
+.ags{font-size:11px;color:rgba(26,43,82,.5);font-family:monospace;margin-bottom:22px;text-align:center}
+.agi{width:100%;padding:11px;border:2px solid rgba(26,43,82,.15);border-radius:8px;font-size:14px;text-align:center;letter-spacing:4px;outline:none;margin-bottom:11px}
+.agi:focus{border-color:var(--blue)}
+.agb{width:100%;padding:11px;background:var(--navy);color:#fff;border:none;border-radius:8px;font-weight:900;font-size:13px;cursor:pointer;font-family:monospace;text-transform:uppercase}
+.age{font-size:10px;color:var(--red);font-family:monospace;margin-top:7px;text-align:center;display:none}
+.agbk{margin-top:12px;display:block;background:transparent;border:none;color:rgba(26,43,82,.3);font-size:10px;cursor:pointer;font-family:monospace;width:100%;text-align:center}
+.api-section{margin-top:20px;padding-top:18px;border-top:1px solid rgba(26,43,82,.1)}
+.api-input{width:100%;padding:10px 12px;border:2px solid rgba(26,43,82,.15);border-radius:8px;font-size:12px;outline:none;font-family:monospace;letter-spacing:1px;margin-bottom:8px}
+.api-input:focus{border-color:var(--blue)}
+.api-btn{width:100%;padding:9px;background:var(--blue);color:#fff;border:none;border-radius:8px;font-weight:900;font-size:12px;cursor:pointer;font-family:monospace;text-transform:uppercase}
+.api-status{font-size:10px;font-family:monospace;margin-top:6px;text-align:center}
+.es{text-align:center;padding:55px;color:rgba(26,43,82,.3);font-family:monospace}
+@media(max-width:480px){.fr{flex-direction:column}.en{font-size:15px}.bdc-head{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<!-- ===== LANDING ===== -->
+<div id="vl" data-v class="on">
+<div class="tk"><span class="tki">O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; </span></div>
+<div class="hero"><div class="mw">
+  <img src="data:image/png;base64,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" alt="IPA Day Brasil" style="max-width:min(420px,80vw);width:100%;height:auto;margin:0 auto 18px;display:block">
+  <div style="display:inline-block;background:var(--navy);color:#fff;border-radius:40px;padding:8px 30px;font-size:22px;font-weight:900;letter-spacing:2px;font-family:Georgia,serif;margin-bottom:28px">2026</div>
+  <br>
+  <button class="cta" onclick="sv('ve')">Quero participar &rarr;</button>
+</div></div>
+<div class="sbar"><div class="sgrid">
+  <div><div class="sn">+20</div><div class="sl">Edi&ccedil;&otilde;es</div></div>
+  <div><div class="sn" style="color:var(--red)">+30K</div><div class="sl">Participantes</div></div>
+  <div><div class="sn">+200</div><div class="sl">Cervejarias</div></div>
+  <div><div class="sn" style="color:var(--red)">85</div><div class="sl">NPS m&eacute;dio das edi&ccedil;&otilde;es</div></div>
+</div>
+<div style="max-width:720px;margin:22px auto 0;padding:14px 18px;text-align:center;background:rgba(26,43,82,.06);border-radius:10px;border:2px dashed rgba(26,43,82,.18)">
+  <div style="font-size:clamp(18px,4.6vw,26px);font-weight:900;color:var(--navy);font-family:Georgia,serif;letter-spacing:-0.5px;line-height:1.2">Agora em <span style="color:var(--red);font-style:italic">5 cidades</span> diferentes!</div>
+</div>
+</div>
+<svg class="wv" viewBox="0 0 1440 60" preserveAspectRatio="none" style="background:var(--yellow)"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="var(--cream)"/></svg>
+
+<!-- Tabela de precificacao -->
+<div class="bcream"><div class="mw">
+  <div class="stitle" style="color:var(--navy)">TABELA DE <span style="color:var(--blue)">PRECIFICA&Ccedil;&Atilde;O</span></div>
+  <p style="text-align:center;font-size:13px;color:rgba(26,43,82,.7);margin-bottom:20px;line-height:1.7">A nota m&eacute;dia da cervejaria no Untappd define o pre&ccedil;o inicial do litro.<br>Quanto mais a cervejaria se envolve, maior o valor recebido por litro.</p>
+  <table class="pt" style="margin-bottom:10px">
+    <thead><tr><th>Nota da Cervejaria</th><th>Pre&ccedil;o/litro</th><th>Bonifica&ccedil;&atilde;o base</th></tr></thead>
+    <tbody>
+      <tr><td>4.31 &ndash; 5.00</td><td class="pp">R$ 35,00</td><td class="bp">30% do volume</td></tr>
+      <tr><td>4.11 &ndash; 4.30</td><td class="pp">R$ 30,00</td><td class="bp">30% do volume</td></tr>
+      <tr><td>3.91 &ndash; 4.10</td><td class="pp">R$ 25,00</td><td class="bp">30% do volume</td></tr>
+      <tr><td>3.71 &ndash; 3.90</td><td class="pp">R$ 20,00</td><td class="bp">30% do volume</td></tr>
+      <tr><td>3.50 &ndash; 3.70</td><td class="pp">R$ 15,00</td><td class="bp">30% do volume</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:10px;color:rgba(26,43,82,.4);font-family:monospace">* 90&ndash;120L por r&oacute;tulo. Pagamento: 31 dias ap&oacute;s o evento.</p>
+</div></div>
+
+<!-- Gatilhos section -->
+<svg class="wv" viewBox="0 0 1440 60" preserveAspectRatio="none" style="background:var(--cream)"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="var(--navy)"/></svg>
+<div class="bnavy"><div class="mw">
+  <div style="text-align:center;margin-bottom:8px">
+    <div style="font-size:11px;color:var(--yellow);letter-spacing:3px;font-family:monospace;font-weight:800;text-transform:uppercase;margin-bottom:10px">Voc&ecirc; tem o poder de mudar isso</div>
+    <div class="stitle" style="color:#fff">Quanto mais voc&ecirc; se envolve,<br><span style="color:var(--yellow)">mais voc&ecirc; recebe.</span></div>
+    <p style="font-size:13px;color:rgba(255,255,255,.75);max-width:520px;margin:0 auto 20px;line-height:1.75">A bonifica&ccedil;&atilde;o come&ccedil;a em 30% e pode ser <strong style="color:var(--yellow)">zerada</strong> &mdash; transformando cada litro em receita m&aacute;xima. Cada gatilho abaixo reduz a bonifica&ccedil;&atilde;o e aumenta o valor que voc&ecirc; recebe por litro de cerveja vendida no evento.</p>
+  </div>
+  <div style="background:rgba(255,255,255,.06);border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.1)">
+    <table class="trig-table">
+      <thead><tr><th>Gatilho</th><th>Escopo</th><th>Redu&ccedil;&atilde;o</th></tr></thead>
+      <tbody>
+        <tr class="trig-odd" style="background:rgba(255,255,255,.04)">
+          <td style="color:#fff"><strong>&#128640; R&oacute;tulo in&eacute;dito</strong><br><span style="font-size:11px;color:rgba(255,255,255,.6)">Cerveja criada exclusivamente para o IPA Day &mdash; nunca vendida ou servida antes do evento.</span></td>
+          <td style="color:rgba(255,255,255,.5)">Por r&oacute;tulo</td>
+          <td style="color:var(--yellow)">&#8722;5%</td>
+        </tr>
+        <tr class="trig-even" style="background:rgba(255,255,255,.08)">
+          <td style="color:#fff"><strong>&#129489;&#8205;&#127866; Cervejeiro presente</strong><br><span style="font-size:11px;color:rgba(255,255,255,.6)">Cervejeiro ou propriet&aacute;rio participa das din&acirc;micas do evento &mdash; degusta&ccedil;&otilde;es guiadas, bate-papo e ativa&ccedil;&otilde;es com o p&uacute;blico.</span></td>
+          <td style="color:rgba(255,255,255,.5)">Todos os r&oacute;tulos</td>
+          <td style="color:var(--yellow)">&#8722;5%</td>
+        </tr>
+        <tr class="trig-odd" style="background:rgba(255,255,255,.04)">
+          <td style="color:#fff"><strong>&#128665; Beer Truck / Chopeira pr&oacute;pria</strong><br><span style="font-size:11px;color:rgba(255,255,255,.6)">Beer Truck ou kit completo de chopeira (2 vias, preferencialmente a gelo) operado pela pr&oacute;pria cervejaria.</span></td>
+          <td style="color:rgba(255,255,255,.5)">Todos os r&oacute;tulos</td>
+          <td style="color:var(--yellow)">&#8722;5%</td>
+        </tr>
+        <tr class="trig-even" style="background:rgba(255,255,255,.08)">
+          <td style="color:#fff"><strong>&#127915; Venda de ingressos</strong><br><span style="font-size:11px;color:rgba(255,255,255,.6)">A cada 6 ingressos Copo Cheio ou Meio Copo vendidos com o cupom/link da cervejaria.</span></td>
+          <td style="color:rgba(255,255,255,.5)">Todos os r&oacute;tulos</td>
+          <td style="color:var(--yellow)">&#8722;5% / bloco de 6</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="margin-top:20px;background:rgba(245,168,48,.15);border:1px solid rgba(245,168,48,.3);border-radius:10px;padding:16px;text-align:center">
+    <div style="font-size:22px;font-weight:900;color:#fff">Ative os 4 gatilhos &rarr; <span style="color:var(--yellow)">bonifica&ccedil;&atilde;o zerada!</span></div>
+    <div style="font-size:12px;color:rgba(255,255,255,.65);margin-top:6px">O pre&ccedil;o base &eacute; pago integralmente. Mais receita, mais visibilidade, mais conexa&otilde;o com o p&uacute;blico.</div>
+  </div>
+</div></div>
+
+<svg class="wv" viewBox="0 0 1440 60" preserveAspectRatio="none" style="background:var(--navy)"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="var(--red)"/></svg>
+<div class="bred"><div class="mw">
+  <div class="stitle" style="color:#fff">O MAIOR FESTIVAL</div>
+  <div style="font-size:22px;font-style:italic;color:var(--yellow);margin-bottom:22px">de IPAs do mundo</div>
+  <button class="cta" style="background:#fff;color:var(--red)" onclick="sv('ve')">Inscrever minha cervejaria &rarr;</button>
+  <div style="margin-top:14px"><button class="al" onclick="sv('vag')">Painel de curadoria</button></div>
+</div></div>
+<div class="tk rd"><span class="tki" style="color:rgba(255,255,255,.5)">O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; </span></div>
+</div>
+
+<!-- ===== EVENTOS ===== -->
+<div id="ve" data-v>
+<div class="tk"><span class="tki">O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; </span></div>
+<div class="esel"><div class="mw" style="padding-top:34px;padding-bottom:56px">
+  <button class="bk" onclick="sv('vl')">&larr; Voltar</button>
+  <div style="font-size:10px;color:var(--red);letter-spacing:3px;font-family:monospace;font-weight:800;text-transform:uppercase;margin-bottom:8px">IPA Day Brasil 2025</div>
+  <div style="font-size:clamp(24px,6vw,32px);font-weight:900;color:var(--navy);letter-spacing:-1px;margin-bottom:6px">Em qual edi&ccedil;&atilde;o sua <span style="color:var(--red)">cervejaria quer participar?</span></div>
+  <p style="font-size:13px;color:rgba(26,43,82,.6);margin-bottom:26px;line-height:1.6">Escolha a edi&ccedil;&atilde;o. A inscri&ccedil;&atilde;o passar&aacute; por curadoria e nossa equipe entrar&aacute; em contato.</p>
+  <div class="egrid" id="eg"></div>
+</div></div>
+<div class="tk yw"><span class="tki" style="color:var(--navy)">O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; </span></div>
+</div>
+
+<!-- ===== FORMULARIO ===== -->
+<div id="vf" data-v>
+<div class="tk"><span class="tki">O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; </span></div>
+<div style="background:var(--navy);padding:18px 20px 24px"><div class="mw">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px">
+    <button style="background:transparent;border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.7);border-radius:6px;padding:5px 11px;font-size:11px;cursor:pointer;font-family:monospace" onclick="sv('ve')">&larr; Trocar edi&ccedil;&atilde;o</button>
+  </div>
+  <div style="font-size:26px;font-weight:900;color:#fff;letter-spacing:-1px">Formul&aacute;rio de <span style="color:var(--yellow)">Inscri&ccedil;&atilde;o</span></div>
+  <div style="margin-top:9px;background:rgba(255,255,255,.12);border-radius:8px;padding:9px 13px;display:inline-flex;align-items:center;gap:9px">
+    <span style="font-size:16px">&#128205;</span>
+    <div><div id="fen" style="font-weight:900;color:#fff;font-size:13px"></div><div id="fed" style="font-size:10px;color:var(--yellow);font-family:monospace;font-weight:700;letter-spacing:1px"></div></div>
+  </div>
+</div></div>
+<div style="background:var(--cream);padding-bottom:56px"><div class="mw" style="padding-top:22px">
+  <!-- Cervejaria -->
+  <div class="card">
+    <div class="fst r">&#127981; Dados da Cervejaria</div>
+    <div class="fr"><div class="fg full">
+      <label>Nome da Cervejaria *</label>
+      <input type="text" id="fbn" placeholder='Ex. Cervejaria "Nome da Cervejaria"'>
+      <span class="em" id="ebn">Obrigat&oacute;rio</span>
+    </div></div>
+    <div class="fr">
+      <div class="fg"><label>Cidade *</label><input type="text" id="fbc" placeholder="Ex.: S&atilde;o Paulo"><span class="em" id="ebc">Obrigat&oacute;rio</span></div>
+      <div class="fg"><label>Estado *</label><select id="fbs"><option value="">UF</option><option value="AC">AC</option><option value="AL">AL</option><option value="AP">AP</option><option value="AM">AM</option><option value="BA">BA</option><option value="CE">CE</option><option value="DF">DF</option><option value="ES">ES</option><option value="GO">GO</option><option value="MA">MA</option><option value="MT">MT</option><option value="MS">MS</option><option value="MG">MG</option><option value="PA">PA</option><option value="PB">PB</option><option value="PR">PR</option><option value="PE">PE</option><option value="PI">PI</option><option value="RJ">RJ</option><option value="RN">RN</option><option value="RS">RS</option><option value="RO">RO</option><option value="RR">RR</option><option value="SC">SC</option><option value="SP">SP</option><option value="SE">SE</option><option value="TO">TO</option></select><span class="em" id="ebs">Obrigat&oacute;rio</span></div>
+      <div class="fg"><label>Instagram</label><input type="text" id="fbi" placeholder="@cervejaria"></div>
+    </div>
+    <div class="fr"><div class="fg full">
+      <label>Link do perfil da cervejaria no Untappd</label>
+      <input type="url" id="fbu" placeholder="https://untappd.com/NomeDaCervejaria" oninput="dbBrewery()">
+      <span class="fn">Cole o link do perfil da sua cervejaria. A nota ser&aacute; buscada automaticamente e determina o pre&ccedil;o inicial do litro.</span>
+      <div id="bw-fetch" style="display:none" class="bfetch loading"><span class="spin">&#9203;</span> Buscando dados da cervejaria&hellip;</div>
+      <div id="bw-data" style="display:none" class="bfetch">
+        <strong id="bw-name"></strong>
+        <div class="bfetch-row">
+          <span class="bfetch-val note" id="bw-rating"></span>
+          <span class="bfetch-val gn" id="bw-price"></span>
+        </div>
+      </div>
+      <div id="bw-manual" style="display:none;margin-top:10px;padding:14px;background:rgba(245,168,48,.12);border:1px solid var(--yellow);border-radius:8px">
+        <div style="font-size:11px;font-weight:800;color:var(--navy);font-family:monospace;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px">&#9888; Busca autom&aacute;tica indispon&iacute;vel</div>
+        <div style="font-size:12px;color:rgba(26,43,82,.8);margin-bottom:10px;line-height:1.5">Informe a <strong>nota m&eacute;dia da sua cervejaria no Untappd</strong> (n&atilde;o a nota individual de uma cerveja) manualmente para seguir com a inscri&ccedil;&atilde;o. A curadoria valida depois.</div>
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <label style="font-size:10px;font-weight:800;color:var(--navy);font-family:monospace;text-transform:uppercase;letter-spacing:1px">Nota m&eacute;dia da cervejaria</label>
+          <input type="number" id="bw-manual-input" step="0.001" min="0" max="5" placeholder="EX: 3.85" style="width:120px;padding:8px 10px;border:1px solid var(--navy);border-radius:6px;font-family:monospace;font-size:14px;font-weight:700" oninput="setManualRating(this.value)">
+          <span class="bfetch-val gn" id="bw-manual-price" style="font-size:11px"></span>
+        </div>
+      </div>
+    </div></div>
+  </div>
+  <!-- Responsavel -->
+  <div class="card">
+    <div class="fst bl">&#128100; Respons&aacute;vel</div>
+    <div class="fr"><div class="fg full"><label>Nome completo *</label><input type="text" id="fcn" placeholder="Nome do respons&aacute;vel"><span class="em" id="ecn">Obrigat&oacute;rio</span></div></div>
+    <div class="fr">
+      <div class="fg"><label>Telefone / WhatsApp</label><input type="tel" id="fcp" placeholder="(11) 99999-9999"></div>
+      <div class="fg"><label>E-mail *</label><input type="email" id="fce" placeholder="contato@cervejaria.com"><span class="em" id="ece">Obrigat&oacute;rio</span></div>
+    </div>
+  </div>
+  <!-- Gatilhos de Engajamento -->
+  <div class="card">
+    <div class="fst nv">&#9889; Gatilhos de Engajamento</div>
+    <p style="font-size:12px;color:rgba(26,43,82,.7);margin-bottom:16px;line-height:1.65">Cada gatilho reduz a bonifica&ccedil;&atilde;o e aumenta o valor que voc&ecirc; recebe no litro. O gatilho de 5% para cervejas lan&ccedil;adas no evento &eacute; marcado na inscri&ccedil;&atilde;o de cada r&oacute;tulo (formul&aacute;rio abaixo). Os demais valem para reduzir a bonifica&ccedil;&atilde;o total, aumentando o pre&ccedil;o pago no litro de todos os r&oacute;tulos selecionados.</p>
+    <div class="ti" id="ti-brewer" onclick="tt('brewer')">
+      <div class="tcb"><span class="tck">&#10003;</span></div>
+      <div style="flex:1">
+        <div class="ti-label">&#129489;&#8205;&#127866; Cervejeiro ou propriet&aacute;rio estar&aacute; presente nas din&acirc;micas do evento</div>
+        <div class="ti-note">Participa&ccedil;&atilde;o ativa com o p&uacute;blico &mdash; degusta&ccedil;&otilde;es guiadas, bate-papo e ativa&ccedil;&otilde;es no dia.</div>
+        <span class="tbg">&minus;5% de bonifica&ccedil;&atilde;o em todos os r&oacute;tulos</span>
+      </div>
+    </div>
+    <div class="ti" id="ti-beertruck" onclick="tt('beertruck')">
+      <div class="tcb"><span class="tck">&#10003;</span></div>
+      <div style="flex:1">
+        <div class="ti-label">&#128665; Empr&eacute;stimo de kit completo de chopeira de 2 vias, ou envio de Beer Truck da cervejaria (pref. a gelo)</div>
+        <div class="ti-note">Envio, e recolha p&oacute;s evento, de equipamento para o servi&ccedil;o das cervejas no dia do evento &mdash; kit completo de extra&ccedil;&atilde;o, cilindro lacrado de no m&iacute;nimo 4kg, mangueiras e conex&otilde;es.</div>
+        <span class="tbg">&minus;5% de bonifica&ccedil;&atilde;o em todos os r&oacute;tulos</span>
+      </div>
+    </div>
+    <div style="background:#fff;border:1px solid rgba(26,43,82,.1);border-radius:8px;padding:12px 14px;margin-bottom:10px">
+      <div style="display:flex;align-items:flex-start;gap:12px">
+        <div style="font-size:20px;margin-top:1px">&#127915;</div>
+        <div style="flex:1">
+          <div style="font-size:13px;color:#1A1A1A;font-weight:600;margin-bottom:3px">Venda de ingressos com o link/cupom da cervejaria</div>
+          <div style="font-size:11px;color:rgba(26,43,82,.6);line-height:1.5;font-style:italic;margin-bottom:8px">Ingressos do tipo <strong>Copo Cheio</strong> ou <strong>Meio Copo</strong> vendidos atrav&eacute;s do link ou utilizando o cupom da cervejaria.</div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+            <label style="text-transform:none;letter-spacing:0;font-size:13px;font-weight:600;font-family:inherit;margin-bottom:0;color:var(--navy)">Quantidade esperada:</label>
+            <input type="number" id="ftk" min="0" value="0" style="width:90px;padding:7px 10px;font-size:14px" oninput="ub()">
+            <span class="tbg">&minus;5% de bonifica&ccedil;&atilde;o a cada 6 ingressos &bull; todos os r&oacute;tulos</span>
+          </div>
+          <div id="tk-preview" style="font-size:11px;font-family:monospace;margin-top:6px;color:rgba(26,43,82,.5)"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Rotulos -->
+  <div class="card">
+    <div class="fst yw">&#127866; Sugest&otilde;es de R&oacute;tulos</div>
+    <p style="font-size:12px;color:rgba(26,43,82,.7);margin-bottom:18px;line-height:1.65">Inscreva <strong>at&eacute; 4 sugest&otilde;es</strong>. Cole o link do Untappd &mdash; nome, estilo, nota, ABV e IBU ser&atilde;o buscados automaticamente. Para lan&ccedil;amentos in&eacute;ditos, marque a op&ccedil;&atilde;o abaixo e informe o estilo e ABV aproximado.</p>
+    <span class="em" id="ebr" style="margin-bottom:10px">Inscreva ao menos 1 r&oacute;tulo</span>
+    <div id="bc"></div>
+  </div>
+  <!-- Card de bonificação (resumo, exibido após gatilhos+rótulos) -->
+  <div class="card">
+    <div class="bfs" id="bfd">
+      <div>
+        <div class="bfl">Bonifica&ccedil;&atilde;o atual</div>
+        <div class="bfn" id="bfn">30%</div>
+        <div style="font-size:10px;color:rgba(255,255,255,.55);font-family:monospace;margin-top:4px">&minus;5% adicional j&aacute; aplicado para lan&ccedil;amentos</div>
+      </div>
+      <div id="bfd-right" style="text-align:right">
+        <div style="font-size:10px;color:rgba(255,255,255,.55);font-family:monospace;margin-bottom:4px">Pre&ccedil;o efetivo para cervejas lan&ccedil;adas no evento</div>
+        <div id="bfd-price" style="font-size:20px;font-weight:900;color:var(--yellow)">&#8212;</div>
+      </div>
+    </div>
+  </div>
+  <button class="sub-btn" onclick="hs()">Enviar Inscri&ccedil;&atilde;o &rarr;</button>
+  <button class="al" onclick="sv('vag')">Painel de curadoria</button>
+</div></div>
+<div class="tk rd"><span class="tki" style="color:rgba(255,255,255,.5)">O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; </span></div>
+</div>
+
+<!-- ===== SUCESSO ===== -->
+<div id="vs" data-v>
+<div class="tk"><span class="tki">O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; </span></div>
+<div class="sw">
+  <div class="se">&#127866;</div>
+  <div class="st">INSCRI&Ccedil;&Atilde;O</div><div class="ss">recebida!</div>
+  <div class="eba">&#128205; <span id="sen" class="eny"></span></div>
+  <p class="sb">Obrigado! Nossa equipe de curadoria analisar&aacute; sua inscri&ccedil;&atilde;o e entrar&aacute; em contato em breve.</p>
+  <button class="cta" onclick="rh()">Nova inscri&ccedil;&atilde;o</button>
+</div>
+<div class="tk yw"><span class="tki" style="color:var(--navy)">O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; O MAIOR CIRCUITO DE EVENTOS CERVEJEIROS DO BRASIL &nbsp;&middot;&nbsp; </span></div>
+</div>
+
+<!-- ===== ADMIN ===== -->
+<div id="vag" data-v>
+<div class="ag"><div class="agc">
+  <div style="font-size:30px;margin-bottom:8px;text-align:center">&#128274;</div>
+  <div class="agt">Painel de Curadoria</div>
+  <div class="ags">IPA Day Brasil 2025</div>
+  <input type="password" class="agi" id="apw" placeholder="&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;" onkeydown="if(event.key==='Enter')ca()">
+  <button class="agb" onclick="ca()">Entrar &rarr;</button>
+  <div class="age" id="aerr">Senha incorreta</div>
+  <button class="agbk" onclick="sv('vl')">&larr; Voltar ao site</button>
+  <div class="api-section">
+    <div style="font-size:11px;font-weight:700;color:var(--navy);margin-bottom:8px;font-family:monospace">&#128273; ANTHROPIC API KEY</div>
+    <div style="font-size:11px;color:rgba(26,43,82,.6);margin-bottom:10px;line-height:1.5">Necess&aacute;ria para busca autom&aacute;tica dos dados do Untappd.</div>
+    <label style="text-transform:uppercase;letter-spacing:1.5px;font-size:10px;font-weight:800;font-family:monospace;margin-bottom:5px;display:block">API Key</label>
+    <input type="password" class="api-input" id="api-key-input" placeholder="sk-ant-api&#8230;">
+    <button class="api-btn" onclick="saveApiKey()">Salvar chave</button>
+    <div class="api-status" id="api-status"></div>
+  </div>
+</div></div>
+</div>
+
+<!-- ===== DASHBOARD ===== -->
+<div id="vd" data-v>
+<div class="dh"><div class="dhi">
+  <div><div class="ds">IPA Day Brasil 2025</div><div class="dt">Painel de <span style="color:var(--yellow)">Curadoria</span></div></div>
+  <div class="da">
+    <button class="bs bbl" onclick="rd()">&#8635; Atualizar</button>
+    <button class="bs bwo" onclick="ec()">&#128202; CSV</button>
+    <button class="bs bwo" onclick="sv('vl')">&larr; Sair</button>
+  </div>
+</div></div>
+<div style="background:var(--cream);padding:18px 18px 56px"><div class="mw">
+  <div class="sc-row" id="dsc"></div>
+  <div class="fb"><div class="fl">Filtrar por evento</div><div class="fe" id="def"></div></div>
+  <div id="sl"></div>
+</div></div>
+</div>
+
+<script>
+const EVENTS=[
+  {id:"sp", name:"IPA Day S\u00e3o Paulo",      date:"08 de agosto",   full:"IPA Day S\u00e3o Paulo \u00b7 08 de agosto de 2025"},
+  {id:"bh", name:"IPA Day Belo Horizonte",date:"29 de agosto",   full:"IPA Day Belo Horizonte \u00b7 29 de agosto de 2025"},
+  {id:"cwb",name:"IPA Day Curitiba",      date:"26 de setembro", full:"IPA Day Curitiba \u00b7 26 de setembro de 2025"},
+  {id:"pet",name:"IPA Day Petr\u00f3polis",     date:"10 de outubro",  full:"IPA Day Petr\u00f3polis \u00b7 10 de outubro de 2025"},
+  {id:"br", name:"IPA Day Brasil",        date:"21 de novembro", full:"IPA Day Brasil \u00b7 21 de novembro de 2025"},
+];
+const PRICE_TIERS=[{min:4.31,max:5.00,price:35},{min:4.11,max:4.30,price:30},{min:3.91,max:4.10,price:25},{min:3.71,max:3.90,price:20},{min:3.50,max:3.70,price:15}];
+const ADMIN_PW="ipaday2025";
+const SK="ipaday-2025-v5";
+// === GOOGLE SHEETS INTEGRATION ===
+// Cole aqui a URL do Web App publicado no Google Apps Script (passo 4 do tutorial)
+const GAS_URL="https://script.google.com/macros/s/AKfycbyfNrDW2Ezbs4e3zb3RbF1JI0PbfUDH4ZZ6F8Gol0p8BlR7mJuyUAOPbU9FuBe75C8D/exec";
+
+async function sendToSheets(sub){
+  if(!GAS_URL||GAS_URL.includes("COLE_AQUI"))return;
+  try{
+    const bwr=sub.breweryWideReduction||0;
+    const bp=getBaseP(sub.breweryRating);
+    const rows=(sub.beers||[]).map(b=>{
+      const bonif=Math.max(0,30-bwr-(b.isLaunch?5:0));
+      const preco=bp?parseFloat((bp*(1-bonif/100)).toFixed(2)):"";
+      const abv=b.fetchedABV||b.abv||null;
+      const fichas=getFichas(sub.breweryRating,abv);
+      return{
+        praca:sub.eventName,
+        cervejaria:sub.breweryName,
+        notaCervejaria:sub.breweryRating||"",
+        cidade:sub.breweryCity,
+        estado:sub.breweryState||"",
+        cerveja:b.fetchedName||b.style||"",
+        estilo:b.fetchedStyle||b.style||"",
+        lancamento:b.isLaunch?"Sim":"N\u00e3o",
+        notaCerveja:b.fetchedRating||"",
+        precoLitro:preco,
+        fichas:fichas?fichas.n:"",
+        contato:sub.contactName,
+        email:sub.contactEmail,
+        telefone:sub.contactPhone||"",
+        dataInscricao:new Date(sub.submittedAt).toLocaleString("pt-BR")
+      };
+    });
+    await fetch(GAS_URL,{
+      method:"POST",
+      mode:"no-cors",
+      headers:{"Content-Type":"text/plain;charset=utf-8"},
+      body:JSON.stringify({praca:sub.eventName,rows:rows})
+    });
+  }catch(e){console.error("Erro ao enviar para Google Sheets:",e);}
+}
+
+let selEv=null;
+let triggers={brewer:false,beertruck:false};
+let beerSt=[{url:"",style:"",abv:"",isLaunch:false,data:null,mName:"",mStyleU:"",mStyleP:"",mAbv:"",mIbu:"",mRating:""},{url:"",style:"",abv:"",isLaunch:false,data:null,mName:"",mStyleU:"",mStyleP:"",mAbv:"",mIbu:"",mRating:""},{url:"",style:"",abv:"",isLaunch:false,data:null,mName:"",mStyleU:"",mStyleP:"",mAbv:"",mIbu:"",mRating:""},{url:"",style:"",abv:"",isLaunch:false,data:null,mName:"",mStyleU:"",mStyleP:"",mAbv:"",mIbu:"",mRating:""}];
+let bwRating=null;
+let dashEF="all",dashSF="all";
+let dbT={};
+
+const ls=()=>{try{return JSON.parse(localStorage.getItem(SK)||"[]")}catch{return[]}};
+const ss=(a)=>localStorage.setItem(SK,JSON.stringify(a));
+const getKey=()=>localStorage.getItem("ipaday-api-key")||"";
+function saveApiKey(){const k=document.getElementById("api-key-input").value.trim();const el=document.getElementById("api-status");if(!k){el.textContent="Digite uma chave v\u00e1lida";el.style.color="var(--red)";return;}localStorage.setItem("ipaday-api-key",k);el.textContent="\u2713 Chave salva!";el.style.color="var(--green)";}
+
+function getBaseP(r){if(!r&&r!==0)return null;const t=PRICE_TIERS.find(t=>parseFloat(r)>=t.min&&parseFloat(r)<=t.max);return t?t.price:null;}
+function getBWR(){const tr=(triggers.brewer?5:0)+(triggers.beertruck?5:0);const tk=Math.floor((parseInt(document.getElementById("ftk")?.value||"0")||0)/6)*5;return Math.min(30,tr+tk);}
+function getBonif(isLaunch,bwr){return Math.max(0,30-bwr-(isLaunch?5:0));}
+function getFichas(bwRat,abv){
+  const r=parseFloat(bwRat);const a=parseFloat(abv);
+  if(isNaN(r)||isNaN(a))return null;
+  if(r>=4.20||a>=7.5)return{n:3,label:"3 fichas \u2022 Premium",cls:"ficha-3"};
+  if(r>=4.00&&a>=5.5)return{n:2,label:"2 fichas \u2022 Intermedi\u00e1ria",cls:"ficha-2"};
+  return{n:1,label:"1 ficha \u2022 Leve",cls:"ficha-1"};
+}
+function fmtP(p){return p!==null&&!isNaN(p)?"R$"+Number(p).toFixed(2).replace(".",","):"\u2014";}
+
+function sv(id){
+  document.querySelectorAll("[data-v]").forEach(e=>e.classList.remove("on"));
+  const el=document.getElementById(id);if(el){el.classList.add("on");window.scrollTo(0,0);}
+  if(id==="vd")rd();
+  if(id==="vf")bf();
+  if(id==="vag"){const k=getKey();if(k){document.getElementById("api-key-input").value=k;document.getElementById("api-status").textContent="\u2713 Chave configurada";document.getElementById("api-status").style.color="var(--green)";}}
+}
+
+async function callClaude(prompt){
+  const key=getKey();if(!key)return null;
+  try{
+    const r=await fetch("https://api.anthropic.com/v1/messages",{
+      method:"POST",
+      headers:{
+        "Content-Type":"application/json",
+        "x-api-key":key,
+        "anthropic-version":"2023-06-01",
+        "anthropic-beta":"web-fetch-2025-09-10",
+        "anthropic-dangerous-direct-browser-access":"true"
+      },
+      body:JSON.stringify({
+        model:"claude-sonnet-4-5",
+        max_tokens:1024,
+        tools:[{type:"web_fetch_20250910",name:"web_fetch",max_uses:2,max_content_tokens:8000}],
+        messages:[{role:"user",content:prompt}]
+      })
+    });
+    const data=await r.json();
+    if(!r.ok){console.error("Claude API error:",r.status,data);return null;}
+    if(data.type==="error"){console.error("Claude API error payload:",data);return null;}
+    for(const b of(data.content||[]).filter(b=>b.type==="text")){
+      try{const m=b.text.replace(/```json|```/g,"").trim().match(/\{[\s\S]*\}/);if(m)return JSON.parse(m[0]);}catch{}
+    }
+    console.warn("Claude response had no parseable JSON:",data);
+  }catch(e){console.error("Claude API network error:",e);}
+  return null;
+}
+
+function dbBrewery(){clearTimeout(dbT.bw);dbT.bw=setTimeout(fetchBrewery,1800);}
+async function fetchBrewery(){
+  const url=(document.getElementById("fbu")?.value||"").trim();
+  const fe=document.getElementById("bw-fetch");
+  const de=document.getElementById("bw-data");
+  const mn=document.getElementById("bw-manual");
+  bwRating=null;
+  if(!url||!url.includes("untappd.com")){fe.style.display="none";de.style.display="none";mn.style.display="none";ub();return;}
+  if(!getKey()){mn.style.display="block";de.style.display="none";ub();return;}
+  fe.style.display="block";fe.className="bfetch loading";fe.innerHTML='<span class="spin">\u29d6</span> Buscando dados da cervejaria\u2026';de.style.display="none";mn.style.display="none";
+  const prompt=`Use the web_fetch tool to access this Untappd brewery page: ${url}
+
+From the HTML content returned, extract:
+1. The brewery name (look for <h1 class="title"> or the main heading)
+2. The brewery rating (look for data-rating attribute on any element, or text like "3.69" near "Ratings", or rating_score in any JSON)
+3. Total check-ins count
+
+IMPORTANT: The rating is typically shown as a decimal number like "3.692" or "4.15" near the word "Ratings". Look for patterns like data-rating="4.15" or "rating_score":4.15 or text like "(3.69)" near star icons.
+
+Return ONLY valid JSON, no markdown:
+{"name":"brewery name","rating":4.15,"checkins":12500}
+If a field is unavailable use null.`;
+  const r=await callClaude(prompt);
+  fe.style.display="none";
+  if(r&&r.rating!==null&&r.rating!==undefined){
+    bwRating=parseFloat(r.rating);
+    const p=getBaseP(bwRating);
+    document.getElementById("bw-name").textContent=r.name||"Cervejaria";
+    document.getElementById("bw-rating").textContent="\u2605 "+bwRating.toFixed(3)+" no Untappd";
+    document.getElementById("bw-price").textContent=p?"Pre\u00e7o inicial: R$"+p+",00/L":"fora da tabela";
+    de.style.display="block";
+    mn.style.display="none";
+  } else {
+    de.style.display="none";
+    mn.style.display="block";
+    document.getElementById("bw-manual-input").value="";
+    document.getElementById("bw-manual-price").textContent="";
+  }
+  ub();[0,1,2,3].forEach(i=>updPrev(i));
+}
+function setManualRating(v){
+  const n=parseFloat(v);
+  if(isNaN(n)||n<=0||n>5){bwRating=null;document.getElementById("bw-manual-price").textContent="";ub();[0,1,2,3].forEach(i=>updPrev(i));return;}
+  bwRating=n;
+  const p=getBaseP(n);
+  document.getElementById("bw-manual-price").textContent=p?"Pre\u00e7o inicial: R$"+p+",00/L":"fora da tabela";
+  ub();[0,1,2,3].forEach(i=>updPrev(i));
+}
+
+function dbBeer(i){clearTimeout(dbT["b"+i]);dbT["b"+i]=setTimeout(()=>fetchBeer(i),1800);}
+async function fetchBeer(i){
+  const url=beerSt[i].url;
+  const fe=document.getElementById("bf-f"+i);
+  const de=document.getElementById("bf-d"+i);
+  const mn=document.getElementById("bf-m"+i);
+  beerSt[i].data=null;
+  if(!url||!url.includes("untappd.com")){if(fe)fe.style.display="none";if(de)de.style.display="none";if(mn)mn.style.display="none";updPrev(i);return;}
+  if(!getKey()){if(fe)fe.style.display="none";if(de)de.style.display="none";if(mn)mn.style.display="block";updPrev(i);return;}
+  if(fe){fe.style.display="block";fe.className="bfetch loading";fe.innerHTML='<span class="spin">\u29d6</span> Buscando dados do r\u00f3tulo\u2026';}
+  if(de)de.style.display="none";
+  if(mn)mn.style.display="none";
+  const prompt=`Use the web_fetch tool to access this Untappd beer page: ${url}
+
+The URL follows the pattern untappd.com/b/brewery-name-beer-name/ID
+
+From the HTML returned, extract:
+1. Beer name: look for <p class="name"> or <h1> with the beer name
+2. Beer style: look for <p class="style"> element 
+3. Beer rating: look for data-rating attribute (e.g. data-rating="4.15") or "rating_score" in JSON
+4. ABV: look for text like "6.5% ABV" or <p class="abv"> - extract just the number
+5. IBU: look for text like "65 IBU" or <p class="ibu"> - extract just the number, or null if not found
+
+Return ONLY valid JSON, no markdown:
+{"name":"beer name","style":"IPA - New England","rating":4.15,"abv":6.5,"ibu":65}
+For IBU: use null if not available on the page (many beers don't show IBU).`;
+  const r=await callClaude(prompt);
+  if(fe)fe.style.display="none";
+  if(r&&r.name){
+    beerSt[i].data=r;
+    if(de){
+      de.style.display="block";de.className="bfetch";
+      de.innerHTML="<strong>"+r.name+"</strong>"+(r.style?'<span style="color:rgba(26,43,82,.6);font-family:monospace;font-size:11px;margin-left:6px">'+r.style+"</span>":"")+
+        "<div class='bfetch-row'>"+
+        (r.rating!==null?'<span class="bfetch-val note">\u2605 '+Number(r.rating).toFixed(2)+'</span>':"")+
+        (r.abv!==null?'<span class="bfetch-val">'+r.abv+'% ABV</span>':"")+
+        '<span class="bfetch-val">'+( r.ibu!==null&&r.ibu!==undefined?r.ibu+" IBU":"N/I IBU")+"</span>"+
+        "</div>";
+    }
+    if(mn)mn.style.display="none";
+  } else {
+    if(de)de.style.display="none";
+    if(mn)mn.style.display="block";
+  }
+  updPrev(i);
+}
+
+function updPrev(i){
+  const el=document.getElementById("pp"+i);if(!el)return;
+  const bwr=getBWR();const bonif=getBonif(beerSt[i].isLaunch,bwr);const bp=getBaseP(bwRating);
+  if(!bp){el.style.display="none";return;}
+  const ep=(bp*(1-bonif/100)).toFixed(2);
+  el.style.display="block";
+  el.innerHTML=
+    "<div class='pp-row'><span class='pp-label'>Base (nota "+(bwRating?bwRating.toFixed(2):"?")+")</span><span class='pp-val'>R$"+bp+",00/L</span></div>"+
+    "<div class='pp-row'><span class='pp-label'>Bonifica\u00e7\u00e3o restante</span><span class='pp-val'>"+bonif+"%</span></div>"+
+    "<div class='pp-row'><span class='pp-label'>Pre\u00e7o pago</span><span class='pp-val big'>"+(fmtP(parseFloat(ep)))+"/L</span></div>";
+}
+
+function tt(id){triggers[id]=!triggers[id];document.getElementById("ti-"+id)?.classList.toggle("ck",triggers[id]);ub();}
+function ub(){
+  const bwr=getBWR();const bonif=Math.max(0,30-bwr);
+  const el=document.getElementById("bfn");const box=document.getElementById("bfd");const pel=document.getElementById("bfd-price");
+  if(el)el.textContent=bonif+"%";if(box)box.classList.toggle("zero",bonif===0);
+  const bp=getBaseP(bwRating);
+  // Preco efetivo considerando lancamento (-5% adicional)
+  if(pel){if(bp){const launchBonif=Math.max(0,bonif-5);const ep=(bp*(1-launchBonif/100)).toFixed(2);pel.textContent=fmtP(parseFloat(ep))+"/L";}else pel.textContent="\u2014";}
+  const tk=parseInt(document.getElementById("ftk")?.value||"0")||0;
+  const tkel=document.getElementById("tk-preview");
+  if(tkel){const sets=Math.floor(tk/6);const rem=tk%6;tkel.textContent=sets>0?sets+" grupo"+(sets>1?"s":"")+" \u2192 \u22125\u00d7"+sets+"% | "+(rem===0?6:6-rem)+" para mais \u22125%":tk>0?(6-tk)+" ingresso"+(6-tk>1?"s":"")+" para o primeiro \u22125%":"";}
+  let zb=box?.querySelector(".zero-badge");
+  if(bonif===0){if(!zb){zb=document.createElement("div");zb.className="zero-badge";zb.textContent="\uD83C\uDF89 Zerada!";box?.appendChild(zb);}}else if(zb)zb.remove();
+  [0,1,2,3].forEach(i=>updPrev(i));
+}
+
+function bf(){
+  if(!selEv){sv('ve');return;}
+  document.getElementById("fen").textContent=selEv.name;
+  document.getElementById("fed").textContent=selEv.date.toUpperCase();
+  Object.keys(triggers).forEach(k=>{triggers[k]=false;document.getElementById("ti-"+k)?.classList.remove("ck");});
+  beerSt=[{url:"",style:"",abv:"",isLaunch:false,data:null,mName:"",mStyleU:"",mStyleP:"",mAbv:"",mIbu:"",mRating:""},{url:"",style:"",abv:"",isLaunch:false,data:null,mName:"",mStyleU:"",mStyleP:"",mAbv:"",mIbu:"",mRating:""},{url:"",style:"",abv:"",isLaunch:false,data:null,mName:"",mStyleU:"",mStyleP:"",mAbv:"",mIbu:"",mRating:""},{url:"",style:"",abv:"",isLaunch:false,data:null,mName:"",mStyleU:"",mStyleP:"",mAbv:"",mIbu:"",mRating:""}];
+  bwRating=null;
+  document.getElementById("bw-fetch").style.display="none";document.getElementById("bw-data").style.display="none";
+  const bwm=document.getElementById("bw-manual");if(bwm){bwm.style.display="none";const bmi=document.getElementById("bw-manual-input");if(bmi)bmi.value="";}
+  if(document.getElementById("ftk"))document.getElementById("ftk").value="0";
+  const labs=["R\u00f3tulo 1","R\u00f3tulo 2 \u2014 opcional","R\u00f3tulo 3 \u2014 opcional","R\u00f3tulo 4 \u2014 opcional"];
+  document.getElementById("bc").innerHTML=labs.map((lbl,i)=>`
+    <div class="bb">
+      <div class="bn">${lbl}</div>
+      <div class="fr"><div class="fg full">
+        <label>Link do r\u00f3tulo no Untappd</label>
+        <input type="url" id="bu${i}" placeholder="https://untappd.com/b/nome-da-cerveja/123456"
+          oninput="beerSt[${i}].url=this.value.trim();dbBeer(${i})">
+        <span class="fn">Cole o link \u2014 nome, estilo, nota, ABV e IBU ser\u00e3o buscados automaticamente.</span>
+      </div></div>
+      <div id="bf-f${i}" style="display:none" class="bfetch loading"></div>
+      <div id="bf-d${i}" style="display:none" class="bfetch"></div>
+      <div id="bf-m${i}" style="display:none;margin-top:10px;padding:14px;background:rgba(245,168,48,.12);border:1px solid var(--yellow);border-radius:8px">
+        <div style="font-size:11px;font-weight:800;color:var(--navy);font-family:monospace;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px">\u26a0 Busca autom\u00e1tica indispon\u00edvel</div>
+        <div style="font-size:12px;color:rgba(26,43,82,.8);margin-bottom:12px;line-height:1.5">Informe os dados do r\u00f3tulo manualmente, exatamente como aparecem no Untappd. A curadoria valida depois.</div>
+        <div class="fr"><div class="fg full">
+          <label>Nome do r\u00f3tulo</label>
+          <input type="text" id="bm-name${i}" placeholder="Exatamente como aparece no Untappd" oninput="beerSt[${i}].mName=this.value.trim();updPrev(${i})">
+        </div></div>
+        <div class="fr">
+          <div class="fg">
+            <label>Estilo (Untappd)</label>
+            <input type="text" id="bm-styleU${i}" placeholder="Ex.: IPA - New England" oninput="beerSt[${i}].mStyleU=this.value.trim();updPrev(${i})">
+          </div>
+          <div class="fg">
+            <label>Estilo divulgado <span style="color:rgba(26,43,82,.5);text-transform:none;font-weight:500">(quando diferente)</span></label>
+            <input type="text" id="bm-styleP${i}" placeholder="Opcional" oninput="beerSt[${i}].mStyleP=this.value.trim()">
+          </div>
+        </div>
+        <div class="fr">
+          <div class="fg" style="flex:0 0 110px;min-width:110px">
+            <label>ABV</label>
+            <input type="text" id="bm-abv${i}" placeholder="Ex: 6.5%" oninput="beerSt[${i}].mAbv=this.value.trim();updPrev(${i})">
+          </div>
+          <div class="fg" style="flex:0 0 110px;min-width:110px">
+            <label>IBU</label>
+            <input type="text" id="bm-ibu${i}" placeholder="Ex: 65 ou N/I" oninput="beerSt[${i}].mIbu=this.value.trim()">
+          </div>
+          <div class="fg" style="flex:0 0 130px;min-width:130px">
+            <label>Nota Untappd</label>
+            <input type="number" id="bm-rating${i}" step="0.01" min="0" max="5" placeholder="Ex: 3.66" oninput="beerSt[${i}].mRating=this.value.trim();updPrev(${i})">
+          </div>
+        </div>
+      </div>
+      <div class="launch-row" id="lr${i}" onclick="tgL(${i})">
+        <div class="launch-cb"><span class="launch-ck">\u2713</span></div>
+        <div>
+          <span class="launch-label"><strong>\uD83D\uDE80 Lan\u00e7amento exclusivo</strong> \u2014 cerveja in\u00e9dita, nunca vendida ou servida em nenhum lugar antes do evento.</span>
+          <div style="font-size:10px;color:var(--orange);font-weight:700;margin-top:2px">\u22125% de bonifica\u00e7\u00e3o neste r\u00f3tulo</div>
+        </div>
+      </div>
+      <div class="launch-fields" id="lf${i}">
+        <p style="font-size:11px;color:rgba(26,43,82,.7);margin-bottom:10px;font-style:italic">Como \u00e9 um lan\u00e7amento, informe o estilo pretendido e o ABV aproximado da receita:</p>
+        <div class="fr">
+          <div class="fg">
+            <label>Estilo pretendido</label>
+            <input type="text" id="ls${i}" placeholder="Ex.: IPA - Imperial / Double" oninput="beerSt[${i}].style=this.value.trim()">
+          </div>
+          <div class="fg" style="flex:0 0 130px;min-width:130px">
+            <label>ABV aproximado (%)</label>
+            <input type="number" id="la${i}" placeholder="7.5" step="0.1" min="0" oninput="beerSt[${i}].abv=this.value.trim();updPrev(${i})">
+          </div>
+        </div>
+      </div>
+      <div id="pp${i}" class="price-preview" style="display:none;margin-top:8px"></div>
+    </div>`).join('');
+  ub();
+}
+function tgL(i){
+  beerSt[i].isLaunch=!beerSt[i].isLaunch;
+  document.getElementById("lr"+i)?.classList.toggle("ck",beerSt[i].isLaunch);
+  const lf=document.getElementById("lf"+i);if(lf)lf.classList.toggle("show",beerSt[i].isLaunch);
+  updPrev(i);
+}
+
+function hs(){
+  ["ebn","ebc","ebs","ecn","ece","ebr"].forEach(id=>{const e=document.getElementById(id);if(e)e.classList.remove("show");});
+  ["fbn","fbc","fbs","fcn","fce"].forEach(id=>{const e=document.getElementById(id);if(e)e.classList.remove("er");});
+  let ok=true;
+  const g=id=>document.getElementById(id)?.value.trim();
+  if(!g("fbn")){document.getElementById("ebn").classList.add("show");document.getElementById("fbn").classList.add("er");ok=false;}
+  if(!g("fbc")){document.getElementById("ebc").classList.add("show");document.getElementById("fbc").classList.add("er");ok=false;}
+  if(!g("fbs")){document.getElementById("ebs").classList.add("show");document.getElementById("fbs").classList.add("er");ok=false;}
+  if(!g("fcn")){document.getElementById("ecn").classList.add("show");document.getElementById("fcn").classList.add("er");ok=false;}
+  if(!g("fce")){document.getElementById("ece").classList.add("show");document.getElementById("fce").classList.add("er");ok=false;}
+  const beers=[0,1,2,3].filter(i=>beerSt[i].url||beerSt[i].style||beerSt[i].mName).map(i=>{
+    const d=beerSt[i].data;const isL=beerSt[i].isLaunch;const m=beerSt[i];
+    // Para lancamento, usa style/abv preenchidos manualmente. Para fetched ok, usa d. Para fallback manual, usa campos m*.
+    const hasManual=!d&&!isL&&(m.mName||m.mStyleU||m.mAbv||m.mRating);
+    return{url:beerSt[i].url,isLaunch:isL,
+      style:isL?beerSt[i].style:(d?.style||(hasManual?m.mStyleU:beerSt[i].style)||""),
+      abv:isL?beerSt[i].abv:(d?.abv||(hasManual?parseFloat(String(m.mAbv).replace("%","").replace(",","."))||null:null)),
+      ibu:isL?null:(d?.ibu!==null&&d?.ibu!==undefined?d.ibu:(hasManual?(m.mIbu&&m.mIbu.toUpperCase()!=="N/I"?parseInt(m.mIbu)||null:null):null)),
+      fetchedName:d?.name||(hasManual?m.mName:null),
+      fetchedStyle:d?.style||(hasManual?m.mStyleU:null),
+      fetchedRating:d?.rating!=null?d.rating:(hasManual&&m.mRating?parseFloat(m.mRating)||null:null),
+      fetchedABV:d?.abv||(hasManual?parseFloat(String(m.mAbv).replace("%","").replace(",","."))||null:null),
+      fetchedIBU:d?.ibu!==null&&d?.ibu!==undefined?d.ibu:(hasManual&&m.mIbu&&m.mIbu.toUpperCase()!=="N/I"?parseInt(m.mIbu)||null:null),
+      manualEntry:hasManual,
+      stylePublished:hasManual?(m.mStyleP||""):"",
+    };
+  });
+  if(!beers.length){document.getElementById("ebr").classList.add("show");ok=false;}
+  if(!ok)return;
+  const tk=parseInt(document.getElementById("ftk")?.value||"0")||0;
+  const bwr=Math.min(30,(triggers.brewer?5:0)+(triggers.beertruck?5:0)+Math.floor(tk/6)*5);
+  const submission={
+    id:Date.now(),submittedAt:new Date().toISOString(),status:"pending",
+    eventId:selEv.id,eventName:selEv.name,eventDate:selEv.date,
+    breweryName:g("fbn"),breweryCity:g("fbc"),breweryState:g("fbs"),breweryInstagram:g("fbi"),breweryUntappdUrl:g("fbu"),breweryRating:bwRating,
+    contactName:g("fcn"),contactPhone:g("fcp"),contactEmail:g("fce"),
+    triggers:{...triggers},ticketsSold:tk,breweryWideReduction:bwr,beers,
+  };
+  ss([...ls(),submission]);
+  sendToSheets(submission);
+  document.getElementById("sen").textContent=selEv.full;sv("vs");
+}
+function rh(){triggers={brewer:false,beertruck:false};selEv=null;sv('vl');}
+function ca(){const pw=document.getElementById("apw").value;const e=document.getElementById("aerr");if(pw===ADMIN_PW){e.style.display="none";document.getElementById("apw").value="";sv("vd");}else e.style.display="block";}
+
+function getBonifS(isL,bwr){return Math.max(0,30-bwr-(isL?5:0));}
+function rd(){
+  const subs=ls();
+  const cnt={all:subs.length,pending:subs.filter(s=>s.status==="pending").length,approved:subs.filter(s=>s.status==="approved").length,rejected:subs.filter(s=>s.status==="rejected").length};
+  document.getElementById("dsc").innerHTML=[["Total",cnt.all,"sc-nv","all"],["Pendentes",cnt.pending,"sc-yw","pending"],["Aprovadas",cnt.approved,"sc-gn","approved"],["Recusadas",cnt.rejected,"sc-rd","rejected"]].map(([l,v,c,f])=>`<div class="sc ${c}${dashSF===f?" on":""}" onclick="ssf('${f}')"><div class="sn2">${v}</div><div class="sl2">${l}</div></div>`).join('');
+  document.getElementById("def").innerHTML=[{id:"all",name:"Todos"},...EVENTS].map(e=>`<button class="feb${dashEF===e.id?" on":""}" onclick="sef('${e.id}')">${e.name}</button>`).join('');
+  let f=subs;if(dashSF!=="all")f=f.filter(s=>s.status===dashSF);if(dashEF!=="all")f=f.filter(s=>s.eventId===dashEF);
+  const lel=document.getElementById("sl");
+  if(!f.length){lel.innerHTML='<div class="es">Nenhuma inscri\u00e7\u00e3o encontrada.</div>';return;}
+  lel.innerHTML=f.sort((a,b)=>b.id-a.id).map(sub=>{
+    const bwr=sub.breweryWideReduction||0;const bp=getBaseP(sub.breweryRating);
+    const glist=[sub.triggers?.brewer?"Cervejeiro":null,sub.triggers?.beertruck?"Beer Truck":null,sub.ticketsSold>0?sub.ticketsSold+" ingressos":null].filter(Boolean);
+    return `<div class="sc-card ${sub.status}" id="sc${sub.id}">
+<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap">
+<div style="flex:1;min-width:200px">
+  <div class="scn">${sub.breweryName}</div>
+  <div class="scm">${sub.breweryCity}${sub.breweryInstagram?" \u00b7 @"+sub.breweryInstagram.replace("@",""):""} \u00b7 ${new Date(sub.submittedAt).toLocaleDateString("pt-BR",{day:"2-digit",month:"short",year:"numeric"})}</div>
+  <div class="tgs">
+    <span class="tg tg-nv">\uD83D\uDCCD ${sub.eventName}</span>
+    <span class="tg tg-cr">${sub.eventDate}</span>
+    ${sub.breweryRating?'<span class="tg tg-yw">\u2605 '+Number(sub.breweryRating).toFixed(2)+'</span>':""}
+    ${bp?'<span class="tg tg-cr">R$'+bp+',00/L base</span>':""}
+    ${sub.breweryUntappdUrl?'<a href="'+sub.breweryUntappdUrl+'" target="_blank" class="tg tg-bl">Untappd \u2197</a>':""}
+  </div>
+  <div class="bpv">
+    ${(sub.beers||[]).map(b=>{
+      const bn=getBonifS(b.isLaunch,bwr);
+      const ep=bp?(bp*(1-bn/100)).toFixed(2):null;
+      const abv=b.fetchedABV||b.abv||null;
+      const fichas=getFichas(sub.breweryRating,abv);
+      return '<div class="bpl">'+(b.isLaunch?"\uD83D\uDE80":"\uD83C\uDF7A")+" "+(b.fetchedName||b.url?.split("/").filter(Boolean).pop()||b.style||"R\u00f3tulo")+(ep?' \u00b7 <span style="color:var(--green);font-weight:900">R$'+ep+"</span>":"")+(fichas?' \u00b7 <span style="color:'+( fichas.n===3?"var(--red)":fichas.n===2?"var(--orange)":"var(--blue)")+';font-size:10px">\uD83C\uDF7A\u00d7'+fichas.n+"</span>":"")+"</div>";
+    }).join("")}
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;gap:5px;flex-shrink:0">
+  <div style="display:flex;gap:3px">
+    ${[["approved","\u2713","var(--green)"],["pending","\u23f3","var(--yellow)"],["rejected","\u2717","var(--red)"]].map(([st,ic,c])=>`<button class="stb" onclick="us(${sub.id},'${st}')" style="border-color:${c};background:${sub.status===st?c:"transparent"};color:${sub.status===st?"#fff":c}">${ic}</button>`).join("")}
+  </div>
+  <button class="db" onclick="td(${sub.id})">Detalhes \u2193</button>
+</div>
+</div>
+<div class="sd" id="sd${sub.id}">
+  <div class="dc">\uD83D\uDC64 ${sub.contactName} \u00b7 \u2709\uFE0F ${sub.contactEmail} \u00b7 \uD83D\uDCF1 ${sub.contactPhone||"\u2014"}</div>
+  <div style="font-size:11px;color:rgba(26,43,82,.7);font-family:monospace;margin-bottom:12px">
+    \u26a1 Gatilhos: ${glist.length?glist.join(" \u00b7 "):"Nenhum"}${bwr>0?" \u00b7 Redu\u00e7\u00e3o brewery: \u2212"+bwr+"%":""}
+  </div>
+  ${(sub.beers||[]).map((b,bi)=>{
+    const bn=getBonifS(b.isLaunch,bwr);
+    const ep=bp?parseFloat((bp*(1-bn/100)).toFixed(2)):null;
+    const abv=b.fetchedABV||b.abv||null;
+    const ibu=b.fetchedIBU!==null&&b.fetchedIBU!==undefined?b.fetchedIBU:"N/I";
+    const fichas=getFichas(sub.breweryRating,abv);
+    return `<div class="bdc">
+  <div class="bdc-head">
+    <div class="bdc-info">
+      <div class="bdc-name">${b.isLaunch?"\uD83D\uDE80":"\uD83C\uDF7A"} ${b.fetchedName||(b.url?"Buscando…":b.style||"R\u00f3tulo "+(bi+1))}</div>
+      <div class="bdc-style">${b.fetchedStyle||b.style||"\u2014"}</div>
+      <div class="bdc-specs" style="margin-top:6px">
+        ${b.fetchedRating!==null&&b.fetchedRating!==undefined?'<span class="spec note">\u2605 '+Number(b.fetchedRating).toFixed(2)+" (r\u00f3tulo)</span>":""}
+        ${abv?'<span class="spec">'+abv+'% ABV</span>':""}
+        <span class="spec">${ibu!=="N/I"?ibu+" IBU":"IBU: N/I"}</span>
+        ${b.isLaunch?'<span class="spec rd">\uD83D\uDE80 Lan\u00e7amento exclusivo</span>':""}
+        ${b.url?'<a href="'+b.url+'" target="_blank" class="spec bl">Untappd \u2197</a>':""}
+      </div>
+      ${fichas?'<div style="margin-top:8px"><span class="ficha-badge '+fichas.cls+'">\uD83C\uDF7A '+fichas.label+"</span></div>":""}
+    </div>
+    ${bp?`<div class="pbox">
+  <div class="pbox-row"><span class="pbox-l">Base (nota ${sub.breweryRating?Number(sub.breweryRating).toFixed(2):"?"})</span><span class="pbox-v">R$${bp},00/L</span></div>
+  <div class="pbox-row"><span class="pbox-l">Brewery-wide</span><span class="pbox-v">\u2212${bwr}%</span></div>
+  ${b.isLaunch?'<div class="pbox-row"><span class="pbox-l">Lan\u00e7amento</span><span class="pbox-v" style="color:var(--red)">\u22125%</span></div>':""}
+  <div class="pbox-row"><span class="pbox-l">Bonif. restante</span><span class="pbox-v">${bn}%</span></div>
+  <div class="pbox-row"><span class="pbox-l" style="font-weight:900;color:var(--navy)">Pre\u00e7o pago</span><span class="pbox-final">${ep!==null?fmtP(ep)+"/L":"\u2014"}</span></div>
+</div>`:`<div class="pbox" style="display:flex;align-items:center;justify-content:center;min-height:80px"><span style="font-size:10px;text-align:center;color:rgba(26,43,82,.4);font-family:monospace">Informe o Untappd<br>da cervejaria para<br>calcular o pre\u00e7o</span></div>`}
+  </div>
+</div>`;
+  }).join("")}
+</div>
+</div>`;
+  }).join('');
+}
+function sef(id){dashEF=id;rd();}function ssf(id){dashSF=id;rd();}
+function td(id){const e=document.getElementById("sd"+id);const b=e?.previousElementSibling?.querySelector(".db");if(!e)return;e.classList.toggle("open");if(b)b.textContent=e.classList.contains("open")?"Fechar \u2191":"Detalhes \u2193";}
+function us(id,status){ss(ls().map(s=>s.id===id?{...s,status}:s));rd();}
+function ec(){
+  let f=ls();if(dashEF!=="all")f=f.filter(s=>s.eventId===dashEF);if(dashSF!=="all")f=f.filter(s=>s.status===dashSF);
+  const h=["Status","Evento","Data","Cervejaria","Cidade","Instagram","Untappd","\u2605 Cerv.","Contato","Email","Tel","Cervejeiro","Beer Truck","Ingressos","Redu\u00e7\u00e3o BW",
+    "R\u00f3tulo1","Estilo1","\u2605Rot1","ABV1","IBU1","Launch1","Pre\u00e7o1","Fichas1",
+    "R\u00f3tulo2","Estilo2","\u2605Rot2","ABV2","IBU2","Launch2","Pre\u00e7o2","Fichas2",
+    "R\u00f3tulo3","Estilo3","\u2605Rot3","ABV3","IBU3","Launch3","Pre\u00e7o3","Fichas3",
+    "R\u00f3tulo4","Estilo4","\u2605Rot4","ABV4","IBU4","Launch4","Pre\u00e7o4","Fichas4",
+    "Data Inscri\u00e7\u00e3o"];
+  const rows=f.map(s=>{
+    const bwr=s.breweryWideReduction||0;const bp=getBaseP(s.breweryRating);
+    const bc=[0,1,2,3].flatMap(i=>{
+      const b=(s.beers||[])[i];if(!b)return["","","","","","","",""];
+      const bn=getBonifS(b.isLaunch,bwr);const ep=bp?(bp*(1-bn/100)).toFixed(2):"";
+      const abv=b.fetchedABV||b.abv||"";const ibu=b.fetchedIBU!==null&&b.fetchedIBU!==undefined?b.fetchedIBU:"N/I";
+      const fichas=getFichas(s.breweryRating,abv);
+      return[b.fetchedName||b.url||"",b.fetchedStyle||b.style||"",b.fetchedRating||"",abv,ibu,b.isLaunch?"Sim":"N\u00e3o",ep?"R$"+ep+"/L":"",fichas?fichas.n+" ficha"+(fichas.n>1?"s":""):""];
+    });
+    return[s.status,s.eventName,s.eventDate,s.breweryName,s.breweryCity,s.breweryInstagram||"",s.breweryUntappdUrl||"",s.breweryRating||"",s.contactName,s.contactEmail,s.contactPhone||"",s.triggers?.brewer?"Sim":"N\u00e3o",s.triggers?.beertruck?"Sim":"N\u00e3o",s.ticketsSold||0,bwr+"%",...bc,new Date(s.submittedAt).toLocaleString("pt-BR")].map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",");
+  });
+  const csv=[h.join(","),...rows].join("\n"),blob=new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8;"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+  a.href=url;a.download="ipaday-"+Date.now()+".csv";a.click();URL.revokeObjectURL(url);
+}
+document.getElementById("eg").innerHTML=EVENTS.map(e=>`<div class="ecard" onclick="sev('${e.id}')"><div><div class="en">${e.name}</div><div class="ed">${e.date}</div></div><div class="ea">&rarr;</div></div>`).join('');
+function sev(id){selEv=EVENTS.find(e=>e.id===id);sv('vf');}
+</script>
+</body>
+</html>
